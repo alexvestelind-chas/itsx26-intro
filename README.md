@@ -1,2 +1,5 @@
 # itsx26-intro
-Mitt första repository i ITSX26!
+Alex Vestelind
+ITSX26
+2026-08-26
+
